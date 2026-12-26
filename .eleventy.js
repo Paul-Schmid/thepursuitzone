@@ -13,6 +13,9 @@ module.exports = async function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("fonts");
   eleventyConfig.addPassthroughCopy("images");
 
+  // For the copyright line. Updates whenever the site is rebuilt.
+  eleventyConfig.addGlobalData("currentYear", () => new Date().getFullYear());
+
   // All posts, newest first.
   eleventyConfig.addCollection("posts", (api) =>
     api.getFilteredByGlob("posts/*.md").sort((a, b) => b.date - a.date)

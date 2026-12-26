@@ -76,9 +76,13 @@
 
   <div class="footer-bottom">
     <a href="#top">Return to top of page</a>
-    <span>Copyright © 2026 · Website Design &amp; Hosting</span>
+    <span>Copyright © 2013–<span id="copyright-year">{{ currentYear }}</span> Paul Schmid · Original design by Rob Orr</span>
   </div>
 </footer>
 </div>
+<script>
+  // Keeps the copyright year current between site rebuilds.
+  document.getElementById("copyright-year").textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
