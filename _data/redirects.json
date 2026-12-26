@@ -1,0 +1,8 @@
+{
+  "/blog/": "/the-pursuit-zone-podcast/",
+  "/support/": "/about/",
+  "/contact/": "/about/",
+  "/nominate/": "/about/",
+  "/category/podcast/": "/the-pursuit-zone-podcast/",
+  "/category/the-pursuit-zone/": "/the-pursuit-zone-podcast/"
+}

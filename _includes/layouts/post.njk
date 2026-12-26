@@ -1,0 +1,32 @@
+---
+layout: layouts/base.njk
+---
+<div class="home-layout">
+
+  <article class="post">
+    <h1>{{ title }}</h1>
+    <p class="post-date"><time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time></p>
+
+    {% if image %}
+    <figure class="post-image">
+      <img src="{{ image }}" alt="{{ imageAlt }}">
+      {% if imageCaption %}<figcaption>{{ imageCaption }}</figcaption>{% endif %}
+    </figure>
+    {% endif %}
+
+    {% if libsynId %}
+    <iframe class="post-player" title="Listen to {{ title }}" src="https://html5-player.libsyn.com/embed/episode/id/{{ libsynId }}/height/90/theme/custom/thumbnail/yes/direction/backward/render-playlist/no/custom-color/f69843/" loading="lazy" allowfullscreen></iframe>
+    {% endif %}
+
+    <div class="post-body">
+      {{ content | safe }}
+    </div>
+
+    {% if tags and tags.length %}
+    <p class="post-tags">Tagged: {% for tag in tags %}<a href="/tag/{{ tag | tagSlug }}/">{{ tag }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>
+    {% endif %}
+  </article>
+
+  {% include "sidebar.njk" %}
+
+</div>

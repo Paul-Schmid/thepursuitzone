@@ -1,0 +1,18 @@
+<aside class="archive-sidebar">
+  <h2>Explore the Archive</h2>
+
+  <h3>Browse by Year</h3>
+  <ul>
+    {%- for item in collections.years %}
+    <li><a href="/{{ item.year }}/">{{ item.year }}</a> <span class="count">({{ item.count }})</span></li>
+    {%- endfor %}
+  </ul>
+
+  <h3>Browse by Category / Tag</h3>
+  <ul class="topic-list">
+    {%- for item in collections.topics | mostUsed(10) %}
+    <li><a href="/tag/{{ item.slug }}/">{{ item.name }}</a> <span class="count">({{ item.count }})</span></li>
+    {%- endfor %}
+  </ul>
+  <p class="all-tags"><a href="/tags/">All {{ collections.topics.length }} tags</a></p>
+</aside>

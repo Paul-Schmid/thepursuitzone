@@ -1,0 +1,11 @@
+---
+layout: layouts/page.njk
+title: All Tags
+permalink: /tags/
+description: "Browse The Pursuit Zone podcast by activity and place."
+---
+<ul class="topic-list">
+  {%- for item in collections.topics %}
+  <li><a href="/tag/{{ item.slug }}/">{{ item.name }}</a> <span class="count">({{ item.count }})</span></li>
+  {%- endfor %}
+</ul>

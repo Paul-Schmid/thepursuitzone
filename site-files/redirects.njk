@@ -1,0 +1,21 @@
+---
+pagination:
+  data: collections.redirects
+  size: 1
+  alias: item
+permalink: "{{ item.from }}"
+eleventyExcludeFromCollections: true
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>This page has moved</title>
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0; url={{ item.relative }}">
+  <link rel="canonical" href="{{ site.url }}{{ item.to }}">
+</head>
+<body>
+  <p>This page has moved. <a href="{{ item.relative }}">Go to the new page</a>.</p>
+</body>
+</html>

@@ -1,0 +1,22 @@
+---
+layout: layouts/page.njk
+title: The Pursuit Zone Podcast
+permalink: /the-pursuit-zone-podcast/
+description: "Every episode of The Pursuit Zone podcast."
+---
+<img class="podcast-artwork" src="/images/TPZ-Podcast-Artwork.jpg" alt="The Pursuit Zone podcast artwork" width="300" height="300">
+
+<table class="episode-table">
+  <thead>
+    <tr><th scope="col">Episode</th><th scope="col">Description</th><th scope="col">Date</th></tr>
+  </thead>
+  <tbody>
+    {%- for post in collections.posts | episodesOnly %}
+    <tr>
+      <td>{{ post.data.episode | episodeLabel }}</td>
+      <td><a href="{{ post.url }}">{{ post.data.title | withoutPrefix }}</a></td>
+      <td>{{ post.date | shortDate }}</td>
+    </tr>
+    {%- endfor %}
+  </tbody>
+</table>

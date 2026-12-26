@@ -1,0 +1,14 @@
+---
+layout: layouts/listing.njk
+eleventyExcludeFromCollections: true
+pagination:
+  data: collections.years
+  size: 1
+  alias: item
+permalink: "/{{ item.year }}/"
+eleventyComputed:
+  title: "Posts from {{ item.year }}"
+  description: "Posts and podcast episodes from The Pursuit Zone in {{ item.year }}."
+---
+{% set list = collections.posts | fromYear(item.year) %}
+{% include "post-list.njk" %}

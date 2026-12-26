@@ -1,0 +1,665 @@
+
+@font-face {
+  font-family: 'Lato';
+  src: url('../fonts/Lato-Lig-webfont.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lato';
+  src: url('../fonts/Lato-LigIta-webfont.woff') format('woff');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lato';
+  src: url('../fonts/Lato-BlaIta-webfont.woff') format('woff');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lato';
+  src: url('../fonts/Lato-Reg-webfont.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lato';
+  src: url('../fonts/Lato-Bol-webfont.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Lato';
+  src: url('../fonts/Lato-RegIta-webfont.woff') format('woff');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'League Gothic';
+  src: url('../fonts/LeagueGothic-Regular-webfont.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'League Gothic';
+  src: url('../fonts/LeagueGothic-Italic-webfont.woff') format('woff');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --background: #F8F7F3;
+  --text: #1e1e1e;
+  --accent: #1F2A44;
+  --content-width: 1100px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #F8F7F3;
+  color: var(--text);
+  font-family: 'Lato', sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.site-header,
+main {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 24px;
+}
+
+a {
+  color: var(--accent);
+}
+
+
+/* ORIGINAL PURSUIT ZONE MASTHEAD */
+
+body {
+  background-image: url('../images/dark-bkg.jpg');
+  background-repeat: repeat;
+}
+
+.site-header,
+main {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.site-header {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+
+.masthead {
+  min-height: 190px;
+  background-image: url('../images/header-bg.png');
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 100% 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 20px 54px;
+  gap: 8px;
+}
+
+.site-logo img {
+  display: block;
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+}
+
+.site-tagline {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  /* tagline.png has wide empty margins above and below the words; this trims them. */
+  aspect-ratio: 480 / 50;
+  object-fit: cover;
+  object-position: 50% 56%;
+}
+
+/* NAVIGATION */
+
+.site-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 40px;
+  padding: 16px 24px;
+  
+  background-image: url('../images/Nav-PatternStroke.png');
+  background-repeat: repeat-x;
+  background-position: bottom center;
+  background-size: auto 3px;
+}
+
+.site-nav a {
+  padding: 8px 0;
+  font-family: 'League Gothic', sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 24px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #737365;
+}
+
+.site-nav a:hover {
+  color: #EC9526;
+}
+
+/* MOBILE HEADER */
+
+@media (max-width: 600px) {
+  .masthead {
+    min-height: 150px;
+    padding: 18px 15px 42px;
+  }
+
+  .site-logo img {
+    max-width: 340px;
+  }
+
+  .site-tagline {
+    max-width: 300px;
+  }
+
+  .site-nav {
+    gap: 0 24px;
+    padding: 14px 12px;
+  }
+
+
+}
+
+
+/* HOMEPAGE TWO-COLUMN LAYOUT */
+
+.home-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr);
+  gap: 50px;
+  max-width: 1100px;
+  margin: 45px auto;
+  padding: 0 24px;
+}
+
+/* Kept for screen readers and search engines, not shown on the page. */
+.recent-posts h1 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.archive-sidebar {
+  position: relative;
+  border-left: none;
+  padding-left: 30px;
+}
+
+.archive-sidebar::before {
+  content: "";
+  position: absolute;
+  left: -25px;
+  top: 0;
+  bottom: 0;
+  width: 12px;
+
+  background-image: url('../images/Nav-PatternStroke-Vertical.png');
+  background-repeat: repeat-y;
+  background-position: center top;
+}
+
+.archive-sidebar h2,
+.archive-sidebar h3 {
+  font-family: 'League Gothic', sans-serif;
+  color: #c45624;
+  text-transform: uppercase;
+}
+
+.archive-sidebar h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 50px;
+  margin: 0 0 20px;
+  font-family: 'League Gothic', sans-serif;
+  font-size: 28px;
+  line-height: 28px;
+  color: #c45624;
+  text-transform: uppercase;
+}
+
+.archive-sidebar h2::before,
+.archive-sidebar h2::after {
+  content: "";
+  display: block;
+  flex: 1;
+  height: 28px;
+  position: relative;
+  top: -4px;
+  background-image: url('../images/Heading-PatternStroke.png');
+  background-repeat: repeat-x;
+  background-position: center center;
+  background-size: auto 100%;
+}
+
+.archive-sidebar h3 {
+  font-size: 21px;
+  font-weight: 400;
+  margin-top: 28px;
+}
+
+.archive-sidebar ul {
+  padding-left: 20px;
+  line-height: 2;
+}
+
+@media (max-width: 700px) {
+  .home-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .archive-sidebar {
+    border-left: none;
+    border-top: 1px solid #dddddd;
+    padding: 25px 0 0;
+  }
+}
+
+/* FOOTER */
+
+.footer-widgets-bg {
+  width: 100%;
+  padding: 48px 0 20px;
+  background-color: transparent;
+  /* The colour carries on below the image when the columns stack on phones. */
+  background-image: url('../images/footer_bg.png'), linear-gradient(transparent 100px, #cbc8b3 100px);
+  background-position: top center;
+  background-repeat: repeat-x, no-repeat;
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 45px;
+  margin: 0 auto;
+  padding: 0 20px;
+  min-height: 105px;
+}
+
+.footer-columns h3 {
+  margin: 0 0 20px;
+  text-align: center;
+  font-family: 'Lato', sans-serif;
+  font-size: 26px;
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1.2;
+  color: #59594f;
+}
+
+.footer-columns p {
+  margin: 0 0 12px;
+}
+
+.footer-columns a,
+.footer-bottom a {
+  color: #c45624;
+  text-decoration: none;
+}
+
+.footer-columns a:hover,
+.footer-bottom a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0;
+  padding: 40px 20px;
+  background-color: #cbc8b3;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .site-footer {
+    width: 100%;
+  }
+
+  .footer-columns {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-center {
+    display: none;
+  }
+
+  .footer-columns h3 {
+    text-align: left;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
+
+body {
+  background: #1e1e1e;
+}
+
+.page-wrap {
+  max-width: 1152px;
+  margin: 0 auto;
+  background-image: url('../images/light-bkg.jpg');
+  background-repeat: repeat;
+}
+
+.site-footer {
+  width: 96%;
+  max-width: 1106px;
+  margin: 0 auto;
+  background-color: transparent;
+}
+
+.archive-sidebar h2 {
+  display: flex;
+  align-items: center !important;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  margin: 0 0 20px;
+  padding: 0;
+  font-family: 'League Gothic', sans-serif;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 28px;
+  color: #c45624;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+
+/* POST LIST ON THE HOMEPAGE */
+
+.post-summary {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 24px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #d6d6bf;
+}
+
+.post-summary:last-child {
+  border-bottom: none;
+}
+
+.post-summary img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.post-summary h2 {
+  margin: 0 0 6px;
+  font-family: 'Lato', sans-serif;
+  font-size: 24px;
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1.2;
+}
+
+.post-summary h2 a {
+  color: #59594f;
+  text-decoration: none;
+}
+
+.post-summary h2 a:hover {
+  color: #c45624;
+}
+
+.post-summary p {
+  margin: 0;
+}
+
+.post-date {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-style: italic;
+  color: #666666;
+}
+
+.topic-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  padding-left: 0;
+  list-style: none;
+  line-height: 1.6;
+}
+
+.count {
+  font-size: 13px;
+  color: #666666;
+}
+
+
+/* EPISODES AND PAGES */
+
+.post a:hover,
+.page-content a:hover,
+.archive-sidebar a:hover,
+.pager a:hover,
+.topic-list a:hover,
+.episode-table a:hover {
+  text-decoration: underline;
+}
+
+.post h1,
+.listing h1,
+.page-content h1,
+.page-content h2 {
+  margin: 0 0 12px;
+  font-family: 'Lato', sans-serif;
+  font-size: 36px;
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1.2;
+  color: #59594f;
+}
+
+.page-content h2 {
+  margin-top: 32px;
+  font-size: 28px;
+}
+
+.post a,
+.page-content a,
+.archive-sidebar a,
+.pager a,
+.topic-list a,
+.episode-table a {
+  color: #c45624;
+  text-decoration: none;
+}
+
+.post-image {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.post img,
+.page-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+.post-image img {
+  max-height: 700px;
+  width: auto;
+}
+
+.post-image figcaption {
+  font-size: 14px;
+  font-style: italic;
+}
+
+.post-player {
+  display: block;
+  width: 100%;
+  height: 90px;
+  margin: 20px 0;
+  border: none;
+}
+
+.post-body {
+  overflow-wrap: anywhere;
+}
+
+.post-tags {
+  margin-top: 28px;
+  font-size: 14px;
+  color: #666666;
+}
+
+.page-content {
+  max-width: 760px;
+  margin: 45px auto;
+  padding: 0 24px;
+}
+
+.page-content p > img:first-child {
+  float: right;
+  max-width: 220px;
+  margin: 6px 0 20px 28px;
+}
+
+@media (max-width: 700px) {
+  .post-summary {
+    grid-template-columns: 100px minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .post-summary img {
+    height: 100px;
+  }
+
+  .page-content p > img:first-child {
+    float: none;
+    display: block;
+    margin: 0 auto 20px;
+  }
+}
+
+@media (max-width: 700px) {
+  .home-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+
+/* BLOG, YEAR, TAG AND PODCAST PAGES */
+
+.listing h1 {
+  margin-bottom: 28px;
+}
+
+.archive-sidebar .all-tags {
+  margin-top: 14px;
+}
+
+.pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.podcast-artwork {
+  display: block;
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 32px;
+}
+
+.episode-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.episode-table th,
+.episode-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #d6d6bf;
+  text-align: left;
+  vertical-align: top;
+}
+
+.episode-table th {
+  font-weight: 700;
+}
+
+.episode-table td:last-child {
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .episode-table th,
+  .episode-table td {
+    padding: 8px 5px;
+    font-size: 15px;
+  }
+}
+
+.archive-sidebar .topic-list {
+  padding-left: 0;
+  line-height: 1.6;
+}

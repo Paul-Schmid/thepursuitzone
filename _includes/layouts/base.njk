@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title or "The Pursuit Zone" }}</title>
+  <meta name="description" content="{{ description or 'The Pursuit Zone podcast archive' }}">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="alternate" type="application/rss+xml" title="The Pursuit Zone" href="/feed.xml">
+</head>
+<body>
+<div class="page-wrap">
+  <header class="site-header">
+
+    <div class="masthead">
+      <a href="/" class="site-logo">
+        <img src="/images/logo.png" alt="The Pursuit Zone">
+      </a>
+
+      <img
+        src="/images/tagline.png"
+        alt=""
+        class="site-tagline"
+      >
+    </div>
+
+    <nav class="site-nav">
+      <a href="/">Home</a>
+      <a href="/about/">About</a>
+      <a href="/the-pursuit-zone-podcast/">Podcast</a>
+    </nav>
+
+  </header>
+
+  <main>
+    {{ content | safe }}
+  </main>
+
+<footer class="site-footer" id="site-footer">
+  <div class="footer-widgets-bg">
+
+    <div class="footer-columns">
+
+      <section class="footer-about">
+        <h3>// About Paul</h3>
+        <p>
+          I was born in the USA. I created The Pursuit Zone
+          and its podcast to fill a creative void. When I'm
+          not producing this podcast I like to run dirt trails
+          and go cycling.
+          <a href="/about/">Learn more about Paul</a>
+        </p>
+      </section>
+
+      <section class="footer-center">
+      </section>
+
+      <section class="footer-site">
+        <h3>// About This Site</h3>
+        <p>
+          What do you call the area outside of the comfort zone?
+          It's called The Pursuit Zone. The idea behind The
+          Pursuit Zone is to interview people that...
+        </p>
+        <p>
+          Learn more about <a href="/about/">The Pursuit Zone</a>
+        </p>
+      </section>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <a href="#top">Return to top of page</a>
+    <span>Copyright © 2026 · Website Design &amp; Hosting</span>
+  </div>
+</footer>
+</div>
+</body>
+</html>

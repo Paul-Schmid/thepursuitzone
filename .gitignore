@@ -1,0 +1,6 @@
+node_modules/
+_site/
+.cache/
+
+# WordPress exports contain private commenter details
+*.xml

@@ -1,0 +1,16 @@
+---
+layout: layouts/base.njk
+title: The Pursuit Zone
+description: An archive of podcast episodes and conversations.
+---
+<div class="home-layout">
+
+  <section class="recent-posts">
+    <h1>Recent Posts</h1>
+    {% set list = collections.posts | limit(5) %}
+    {% include "post-list.njk" %}
+  </section>
+
+  {% include "sidebar.njk" %}
+
+</div>

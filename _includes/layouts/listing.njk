@@ -1,0 +1,13 @@
+---
+layout: layouts/base.njk
+---
+<div class="home-layout">
+
+  <section class="listing">
+    <h1>{{ title }}</h1>
+    {{ content | safe }}
+  </section>
+
+  {% include "sidebar.njk" %}
+
+</div>

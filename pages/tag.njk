@@ -1,0 +1,14 @@
+---
+layout: layouts/listing.njk
+eleventyExcludeFromCollections: true
+pagination:
+  data: collections.topics
+  size: 1
+  alias: item
+permalink: "/tag/{{ item.slug }}/"
+eleventyComputed:
+  title: "Posts tagged {{ item.name }}"
+  description: "Posts and podcast episodes from The Pursuit Zone tagged {{ item.name }}."
+---
+{% set list = collections.posts | withTag(item.name) %}
+{% include "post-list.njk" %}
