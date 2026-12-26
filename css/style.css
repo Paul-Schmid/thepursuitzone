@@ -359,8 +359,9 @@ main {
   margin: 0;
   padding: 40px 20px;
   background-color: #cbc8b3;
+  color: #fafafa;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 400;
 }
 
 @media (max-width: 700px) {
@@ -389,7 +390,7 @@ main {
 }
 
 body {
-  background: #1e1e1e;
+  background: #1e1e1e url('../images/dark-bkg.jpg') repeat;
 }
 
 .page-wrap {
