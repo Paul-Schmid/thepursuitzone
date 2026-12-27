@@ -14,8 +14,8 @@ layout: layouts/base.njk
     </figure>
     {% endif %}
 
-    {% if libsynId %}
-    <iframe class="post-player" title="Listen to {{ title }}" src="https://html5-player.libsyn.com/embed/episode/id/{{ libsynId }}/height/90/theme/custom/thumbnail/yes/direction/backward/render-playlist/no/custom-color/f69843/" loading="lazy" allowfullscreen></iframe>
+    {% if episode %}
+    <audio class="post-player" controls preload="metadata" aria-label="Listen to {{ title }}" src="{{ episode | audioUrl }}"></audio>
     {% endif %}
 
     <div class="post-body">

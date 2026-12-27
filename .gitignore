@@ -4,3 +4,5 @@ _site/
 
 # WordPress exports contain private commenter details
 *.xml
+# except the podcast feed, which has to be published
+!podcast/podcast.xml

@@ -16,6 +16,16 @@ module.exports = async function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("fonts");
   eleventyConfig.addPassthroughCopy("images");
 
+  // The podcast feed that Apple Podcasts, Spotify and other apps read. See podcast/README.txt.
+  eleventyConfig.addPassthroughCopy({ "podcast/podcast.xml": "podcast.xml" });
+
+  // The address of an episode's MP3 on Cloudflare R2. The list is in _data/episodeAudio.json.
+  const episodeAudio = require("./_data/episodeAudio.json");
+  eleventyConfig.addFilter("audioUrl", (episode) => {
+    if (!episodeAudio[episode]) throw new Error(`No audio file for episode "${episode}" in _data/episodeAudio.json`);
+    return "https://audio.thepursuitzone.com/" + episodeAudio[episode];
+  });
+
   // The podcast feed still uses the episode photos' old WordPress addresses, so publish
   // a copy of each one there too. The list is in _data/oldImages.json.
   eleventyConfig.on("eleventy.after", ({ dir }) => {

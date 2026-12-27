@@ -554,9 +554,8 @@ body {
 .post-player {
   display: block;
   width: 100%;
-  height: 90px;
+  height: 54px;
   margin: 20px 0;
-  border: none;
 }
 
 .post-body {
