@@ -1,3 +1,6 @@
+const fs = require("fs");
+const path = require("path");
+
 // Tag addresses from the original site, so /tag/se-asia/ and the rest keep working.
 const originalTagSlugs = require("./_data/tagSlugs.json");
 const tagSlug = (name) =>
@@ -12,6 +15,16 @@ module.exports = async function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("css");
   eleventyConfig.addPassthroughCopy("fonts");
   eleventyConfig.addPassthroughCopy("images");
+
+  // The podcast feed still uses the episode photos' old WordPress addresses, so publish
+  // a copy of each one there too. The list is in _data/oldImages.json.
+  eleventyConfig.on("eleventy.after", ({ dir }) => {
+    for (const [from, to] of Object.entries(require("./_data/oldImages.json"))) {
+      const copy = path.join(dir.output, from);
+      fs.mkdirSync(path.dirname(copy), { recursive: true });
+      fs.copyFileSync(path.join(__dirname, to), copy);
+    }
+  });
 
   // For the copyright line. Updates whenever the site is rebuilt.
   eleventyConfig.addGlobalData("currentYear", () => new Date().getFullYear());
