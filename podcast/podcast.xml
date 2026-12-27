@@ -12,6 +12,7 @@
 
   <channel>
     <atom:link href="https://www.thepursuitzone.com/podcast.xml" rel="self" type="application/rss+xml"/>
+    <itunes:new-feed-url>https://www.thepursuitzone.com/podcast.xml</itunes:new-feed-url>
     <title>The Pursuit Zone</title>
     <pubDate>Mon, 15 Dec 2025 06:29:02 +0000</pubDate>
     <lastBuildDate>Sun, 27 Dec 2026 23:08:41 +0000</lastBuildDate>
