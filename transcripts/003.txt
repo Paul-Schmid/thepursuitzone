@@ -1,0 +1,222 @@
+## 00:00 Introduction
+
+Paul: This is Paul Schmid. Welcome to the Pursuit Zone. While in college at Iowa State University, my next guest teamed up to design and install a water valve for a rural Malian village. It was a life-changing experience. After graduation, he volunteered for the Peace Corps in Nicaragua, and while there, co-founded Emerging Opportunities for Sustainability, EOS for short, a not-for-profit organization dedicated to producing technology that is low-cost, promotes health and welfare, and minimizes damage to the environment. In 2012, he was awarded the STATEment Makers honor from the Iowa State Alumni Association for his early personal and professional accomplishments. Wes Meier, welcome to the Pursuit Zone.
+
+Wes: Thank you so much, Paul.
+
+## 00:55 From the farm to engineering
+
+Paul: Wes, what got you into mechanical engineering?
+
+Wes: I guess it all started when I was a kid. I loved tinkering with different things. I grew up on a small family farm, and obviously my dad kept me very occupied and kept me out in the fields, kept me outside. And that kind of created the interest of taking things apart, breaking them, refixing them, understanding how they work. I guess that kind of led into opportunities that led me to Iowa State. I grew up in Iowa, Iowa State being close, but a great engineering university. It kind of had the path well paved out for what I wanted to do.
+
+Paul: What part of Iowa did you grow up in?
+
+Wes: I grew up in the northeastern part. It’s just south of Waterloo, a small town called La Porte City, Iowa.
+
+Paul: Hmm. I’ve never heard of that.
+
+Wes: Yeah, it’s pretty small, a couple thousand people only.
+
+Paul: There’s a lot of those towns in Iowa that I’ve never heard of.
+
+Wes: Yes, indeed. That’s what Iowa’s known for.
+
+## 01:55 Designing a water valve for Mali
+
+Paul: So tell me about the senior design class project.
+
+Wes: This class was called Appropriate Technology Design. Basically, it’s an opportunity for students to really understand what human-centered design is, and how to take the concept of engineering and utilize it in making a difference in a different environment. This environment was the developing world, and we focused on Mali, Africa. It started off learning basics about understanding the process of engineering, understanding the audience, understanding the characteristics you need to have to make an appropriate design. And obviously, the hardest part for us was understanding what the problem is.
+
+With some help from the professor and other people that had been to Mali, we learned that they had already installed a water system, utilizing a tank and a series of solar pumps and then valves at the very end. These valves were Chinese-made and very cheap. They were the only ones that were available, and they leaked. So it kind of defeated the whole purpose when you have this amazing system installed and working, but the valves leak water all day, losing very clean water that could be stored and people could use.
+
+So our task was to design a water valve that is appropriate for its audience, appropriate for the culture, the climate, utilizes local materials, something that would make sense that people would use. Throughout the whole semester, we came up with various ideas, various prototypes. We had a team of five of us, senior mechanical engineers, came up with a final design, made a cool prototype out of wood. And ultimately, I was lucky enough to actually take the design with me to Mali, Africa, and spend a couple months trying to incorporate design into practice.
+
+Paul: Did any other team members go along with you?
+
+Wes: There’s one other team member, Greg McGrath, another founder of EOS. The two of us, along with other students that were working on different projects as well. I think there’s a total of six students and a professor and a grad student.
+
+## 04:36 Life in a Malian village
+
+Paul: Tell me about that experience in Mali.
+
+Wes: Eye-opening. Absolutely eye-opening. I did a study abroad before, so I had been out of the country and understood what other people think of America. But going to Mali was a whole other step, a completely different level of standard of living. The basic food staple was millet, mixed millet that was ground up, made kind of like a porridge, kind of like just a really dull oatmeal. They added peanuts to add some protein to their diet, but that’s what people would eat three times a day, a mixture of millet and peanuts.
+
+Paul: So, were you stuck eating that diet as well?
+
+Wes: We were lucky enough to have a little better access to a little bit more food. We had some vegetables every once in a while, and actually, there’s a local baker who utilized a really cool traditional oven, just kind of a big mud igloo that they heat up on the inside with fire. They had some flour and made bread, and so we also had bread. I’d say I ate very healthily, definitely better than most people do on an average day.
+
+Paul: Did you live in a tent? Did you have some kind of structure? How did that work?
+
+Wes: The village that we stayed in was about three hours outside of the capital. It was about an hour on a brand new paved road, I think funded by the Millennium Challenge Corporation. And after that hour ride, we had another two hours on a bumpy road. Realistically, it would have only been maybe a half an hour, maybe an hour drive here in the U.S., but there it was just so bumpy, so hilly, going over big rocks. So we were really kind of out in the middle of nowhere, and obviously, no access to electricity or anything.
+
+They did have, however, some type of a compound built. We were the first student group to come down there on this exchange, but there had been other groups there that weren’t students, so we were lucky enough to stay in some type of a compound. But people were living in mud huts, usually round huts, configured with five or six of these huts kind of in one big circle. That was their family and extended family, so they had that kind of support circle. In our community of about 1,000 people, there would be maybe 20 or so different rings of extended family members living together.
+
+Paul: Is it desert-like? Are there trees? What’s the landscape?
+
+Wes: In Mali, it was six months of dry season, six months of rain. We were coming on the very end of the dry season, so everything was just pure dust. We went for a run. There’s at least an inch of dust all over. You walk on it, it just puffs up at you, because it hasn’t rained for six months. Towards the end of our stay, though, it actually started raining. And when it rains, it pours. It was pretty awesome experiencing that and seeing everybody so happy, because now people can start planting crops and it’s the start of a new season. There’s a huge area where they said there was a huge flowing river, with water up 10 feet high during the rainy season. But when we were there, we walked through it. It was completely bone dry.
+
+## 08:15 The donkey factor
+
+Paul: Were there any challenges to installing the valve when you got there?
+
+Wes: Oh, absolutely. For my experience, I gained the most just learning about the culture and the climate and how things work. The second part was obviously trying to design this water valve and make it appropriate for the people. We used wood, we used hose clamps and hinges and different things from the U.S., which are very readily available. But in Africa, it’s kind of a different game. So we had to redesign things once we were there and kind of realize what they had locally available.
+
+The final design we came up with actually used a bicycle inner tube. We knew bikes were readily available, and even an inner tube with a punched hole in it, we could use, because we just used a small chunk of the inner tube. The main concept of the water valve was to connect the bicycle inner tube to the water source, and we had a way of pinching off the rubber, forming a perfect seal. We thought the rubber would withstand much harsher conditions, with it being very dry and sandy, especially with the sun, and that would work better than these cheap Chinese valves. Every time you open and close those, sand gets in them, they grind down and start wearing and tearing and losing water.
+
+Paul: Is there a point where they fail and they’re able to either repair them or to remanufacture them?
+
+Wes: Rubber is obviously going to fail at some time, but it’s easily replaceable, and obviously low cost or technically free for people, because it could be abandoned from another bike. We had kind of a frame made of local wood to enclose it and properly seal and unseal the rubber. It went through many iterations. We had to build some legs and put it on there, put it on top of the valve. We installed one, went home, and we trained some of the local members, just got some user feedback to see how it worked. Came back the next day, and a donkey hit it, and we called it the donkey factor.
+
+Sitting at our desk in the U.S. trying to design this, we wouldn’t have incorporated a donkey in the design. Obviously a great learning experience. We realized that there are many other conditions that we’re not aware of. And so we redesigned it. The design, I don’t think, is still in use, just because we were unable to get a small enough valve that would hold water and seal properly compared to the existing. So although we learned a lot, we don’t think it actually ended up being as successful as we hoped.
+
+## 11:21 Joining the Peace Corps
+
+Paul: How did you go about making the decision, once you graduated, to go into the Peace Corps?
+
+Wes: It was truly a very, very unique situation and a very tough decision, one of the toughest decisions I’ve made. I had some type of a spark ignited in me about a year before I graduated. I found out about some of these awesome classes. There’s also a sustainable engineering course, and a couple of entrepreneurial courses that I started taking, and realizing that I could really make a difference with my degree. And also I had a desire to travel and learn and see many other things out there. So I kind of took a leap of faith and started applying, started talking to people.
+
+At the same time I started applying for jobs, the typical engineering route. So I was kind of stuck in the corner. I had some offers, and I started looking down the Peace Corps route. And just one night it kind of hit me. It was like, this is the only time I can do this. I would have no other opportunity to do this later in life. Now’s the time. And I kind of just dropped all the corporate engineering jobs and started full bore applying for the Peace Corps. After that, it just kept getting more and more exciting, learning about what I could be doing abroad, until I was nominated and accepted the offer to serve in Central America.
+
+Paul: How long of a commitment is that?
+
+Wes: The Peace Corps is generally two years and three months. Two years of productive service, and generally three months for cultural training, language training, technical training. I was nominated to serve as an agricultural Peace Corps volunteer, focusing on food security and serving in Nicaragua, Central America.
+
+Paul: Did you have an opportunity to choose the area of the world? How does that work?
+
+Wes: There’s a large amount of people applying, and there’s a large amount of countries that people go and serve. The majority of the volunteers served in Africa. Coming from Africa, I really enjoyed my experience, but I really wanted to learn Spanish. I didn’t speak any Spanish before. I wanted to focus on and live with rural families. Speaking with my recruiter and other returned Peace Corps volunteers, I learned that joining the agricultural sector, obviously growing up on a farm, would give me an opportunity to live in very rural areas and live in Central America. I did have to petition and try to work hard to get there, and I was nominated to go down to Nicaragua.
+
+## 14:28 Learning Spanish by trial by fire
+
+Paul: How long have you been speaking Spanish?
+
+Wes: Since day one in Nicaragua. I took one year in high school and obviously forgot that through the rest of high school and college. But once I got there, it was 100 percent Spanish. The training that Peace Corps has is one of the best trainings in the world. A lot of the interaction is with a Spanish-speaking facilitator, a Nicaraguan that spoke very Nicaraguan Spanish. Even though she may have spoken a little bit of English, she was prohibited from speaking English. So even my first day, I had my dictionary beside me and a lot of moving my hands around and acting to figure out what words meant, and pointing at different things and how to say them, and taking notes.
+
+But ultimately, trial by fire, that’s the best way to learn. I lived with a host family, and there was a younger boy and a younger girl that I spent time with in the evenings talking, pointing to things, writing down in my little notebook what the word meant, and practicing things with them. It was a pretty grueling process, but obviously paid off after three months. I had class maybe eight hours a day straight, and I’d get off, we’d have lunch, I’d talk in Spanish, learn different things. We’d go and learn technical skills, agricultural skills that were appropriate for Nicaragua, all in Spanish. After the three months, I felt pretty comfortable going and living by myself and speaking conversationally to Nicaraguans, to at least start building relationships.
+
+Paul: Wow. Would you gauge yourself now as, like, a fluent expert speaker, or would you call yourself an intermediate? What do you say?
+
+Wes: I guess the fluent term is used loosely. I can speak very well. I can understand 99% of everything, and if I don’t, I know how to ask to understand 100%. But on the technical scale, I’m actually an intermediate advanced, I believe. There’s actually a language scale. Fluent is the highest level, and so I’m not there. I doubt I’ll ever get there. But right now I’m more than adequate to speak as much as I need to.
+
+After a year, I felt awesome. I could speak with anybody. I had built up great relationships. You realize that without speaking, without understanding people, it’s so hard to build up friendships. I had a lot of younger people in my village, but I couldn’t get to know them because I couldn’t speak the language, until after the first year. We had a lot of good jokes. And by joking, you really know the language.
+
+Paul: I’m impressed. I mean, a year, that’s pretty fast, I think.
+
+Wes: Well, thanks. But like I said, that’s the only thing I spoke. I did get a break to talk to people in the U.S. and other volunteers speaking English. It would have taken me 10 years to learn Spanish from the U.S. So obviously living in country is super, super important and really helped aid in the process.
+
+## 17:54 Living in Nicaragua
+
+Paul: Describe what it was like there, living in Nicaragua.
+
+Wes: One of the most beautiful countries I’ve ever been in. It’s a land of lakes and volcanoes. They have two huge lakes in the middle of the country. They have over 23 volcanoes that run right down from north to south, a couple of them very active, a couple of them dormant. It borders Costa Rica and Honduras. It’s one of the largest countries in Central America, the poorest country in Central America, and actually the second poorest country in the Western Hemisphere, right behind Haiti. So an average income, people make about $2 a day. Mind you, the majority of these Nicaraguans are farmers or rural family members. They don’t receive a $2 check in the mail every day. They live off subsistence farming.
+
+Depending on the area, they have six months of rain and six months of dry season, and during the rainy season, they can get two or three crops in. Farmers in Iowa, you plant corn in the beginning of the spring and you harvest in the fall. There, they actually can get in two seasons of corn or beans or millet, some of the main staple crops. They invest almost all their money into buying the seed, and they plant and they harvest. Then right after the harvest season, they have a little excess money that they use to buy extra goods, and they save up the grain, and that’s their form of currency.
+
+It’s one of the safest countries in Central America. And the people there are so amazing. I’d be walking through a random village I didn’t know up in the mountains, and people would stop and say hi and talk to me and invite me in and give me a plate of beans and rice. They have so little, but they’re still offering this plate and this gesture of coming into their home, the hospitality. That was something that’s truly irreplaceable.
+
+## 20:07 The oven that started a bakery
+
+Paul: What were the projects that you were working on there?
+
+Wes: I went down in the agricultural sector, but being an engineer and loving engineering since I was young, I really wanted to use that engineering degree. So I started learning about technologies that have been implemented in developing countries. It was the same kind of process that I did in Mali, just learning what’s there, what kind of needs people have, and what kind of resources they have. It’s not all about “What do you want?” It’s more like, what kind of resources do you have available, and how can we make your life easier, save time, potentially help people generate income, or improve the environment?
+
+One of the first ones was an improved oven. There’s a design that was already designed, so not reinventing the wheel, but learning how to improve it. You would take a metal barrel, cut the top, put some hinges on it, basically make a door, and then put a rack on the inside, set the barrel horizontal, and build kind of a little house around the barrel with bricks. You would light a fire underneath the barrel. The fire would pass on both sides of the barrel and exit out the top, and on the inside you could put baked goods.
+
+This design replaces their traditional oven, which is very similar to what they had in Africa, a mud-shaped igloo that people would burn fire on the inside. When it was hot enough, they’d push the fire off to the side, put the baked goods inside, and it would bake. With the barrel, the heat would be on the outside, and it would improve, obviously, the flavor. There’s not a smoky flavor, and these improved ovens were over 90% more efficient.
+
+I installed one in my community and saw how much the people loved them. Before, baking was a task they did. Now it was a task they loved. I built one in a common area in my community. Most women would get together, and we actually started a bakery. We started once a week with a group of, I think, eight or nine women, and then it started going to two times a week. We’d all bring some flour, some millet flour or corn flour or wheat flour, mix it up and add sugar and different things, and make baked goods. It was just a good social outlet.
+
+Then I got other community members involved and had focus groups, understanding how the technology worked and also how we can improve it. What kind of heights, what kind of alterations could we make that used more local materials, or made it easier for them to use, or else made it more efficient to burn firewood?
+
+Paul: Wow, very impressive.
+
+Wes: It was an amazing experience. It was awesome to have that friendship built up with the community and having everybody involved around this awesome technology.
+
+Paul: So anybody out there thinking about joining the Peace Corps, what advice would you have for them?
+
+Wes: Do it. It’s a very tough decision, it’s a very unique road to take, but it’s something that changed my life for the better. It opened up so many different opportunities for me. I learned so much about myself, so much about the world, and really learned a ton more about the U.S. and how the world thinks of the U.S. People looked up to the United States as just a dream world, where everybody’s dreams happen. It was very unique to hear that, when I see that people in Nicaragua sometimes are even happier with less, with the simple joys of some very simple humor. People would have just constant joy being around family and friends, and people in the U.S. get caught up with insurance and taxes and different things. It was an eye-opening experience to see what true happiness is.
+
+## 25:06 How EOS began
+
+Paul: Tell me about the genesis of EOS.
+
+Wes: Backtrack to my senior year of college, when I was in the middle of the senior design course. Greg McGrath, another founder of EOS, Chris Deal, another mechanical engineer, and then Lee Beck, an ag and food science major, the four of us met a couple times. We had a crazy idea over a couple of Keystone Lights, talking about what we can do with our lives. Very open, no idea what we wanted to do, but we wanted to use our skills to make a difference. We kept having these meetings on a weekly basis until we started coming up with the idea that we wanted to create kind of a business plan to set forth what we wanted EOS to do.
+
+We created a name, Emerging Opportunities for Sustainability. We wrote a small business plan, actually applied for a grant from Iowa State, and won $2,000 from the Pappajohn scholarship. So now we have an idea, we have some small funding, we can really make this happen. And that was coinciding with the time that I was looking into doing the Peace Corps. This served as an awesome vehicle to take the concept of EOS, of using technology, and really make it happen in the country where I would serve.
+
+On the flip side, Greg McGrath stayed in the U.S. and started working for General Mills, but he built up EOS from the organizational standpoint, looking into how we become a 501(c)(3), an official nonprofit, applying with the IRS, setting up our bylaws. This is all happening while I was down in Nicaragua, understanding what technologies we wanted to use. We’d have phone calls, and I’d say, “Hey, I want to learn and install a drip irrigation system.” And they did a lot of research in the U.S. and sent me a bunch of information, packets and articles, and with that support, I was able to install a drip irrigation system. Throughout the two years, I was able to really define what technologies really make a difference, and how we promote and implement these technologies to make a positive impact in the lives of, for now, Nicaraguans.
+
+Paul: How many people work for EOS?
+
+Wes: Right now, we have nine full-time Nicaraguan engineers, accountants, and business managers working in-country. In the U.S., we have about 12 volunteers, all volunteers. We have people out in California, in Colorado, Montana, Florida, Chicago, even out east. Our board of directors is a very diverse board, but all very dedicated to the vision and mission of EOS. It’s been awesome to have such an amazing, supportive team.
+
+Paul: Wes, what’s your role in EOS? How often do you get to Nicaragua?
+
+Wes: I get to Nicaragua every 6 to 12 months. I came back from Nicaragua in 2010. I was going back about every 6 months, and now, with a full-time job, I try to make it back. Never back there enough. My role is to continue managing the Nicaraguan operations, overseeing the projects that we’re doing, working with our team. We have a country director, Alvaro, who manages the whole team, the 8 other employees. We have accountants and technicians, who are basically getting their hands dirty and really installing the technologies. So I’m coordinating with them strategically, setting plans, setting goals, approving budgets, to make the biggest impact with the amount of resources that we have, which primarily come from donors right now.
+
+Paul: How many volunteers work for EOS?
+
+Wes: We have about 12 dedicated volunteers. We have maybe up to 20, 25 who are kind of on the outskirts that provide support, services here and there. But we have about 12 that are working, for sure, on a weekly basis, sometimes even on a daily basis.
+
+Paul: Can you ever get enough volunteers?
+
+Wes: No, not at all. The cool thing is our volunteers are actually specialists. We have technology specialists, we have design specialists, we have marketing specialists. We’ve really searched out friends and family members and contacts who have a passion to make a difference. That’s the biggest and most important thing. But beyond that, the skills that we have found from different people have been phenomenal in helping us take EOS to where it is now. Everything we’ve done in the U.S. has been from volunteers, and we’re definitely always looking for more.
+
+## 31:19 Biogas and clean water
+
+Paul: You mentioned the oven, you mentioned drip irrigation. What are some of the other projects that EOS has going on in Nicaragua?
+
+Wes: We have an awesome design called a biogas digester. It’s a fairly simple design utilizing a big plastic bag that we bury in the ground and add cow manure to, but it can use any organic material. You insert the cow manure on one side, and it decomposes and produces methane. And since it’s in a large plastic bag, we can capture the methane and actually pipe it into the kitchen with just a half-inch PVC pipe. We hook it in the back side of an actual gas burner stove, just like we have in the U.S. We turn the valve open and we have a flame of gas. It’s odor free. It looks just like a gas stove, and it cooks just like a gas stove.
+
+So this is an amazing technology where you’re putting in cow manure and you’re getting out methane. The total system is something around $100 and $150, but if people make the investment, they can pay for it within eight months. Again, it utilizes all local materials. And we have a pressure relief valve, so if the gas were to build up, we have a really simple design utilizing a pop bottle and water and a T-tube. Very simple, again, very appropriate, something that really makes sense for Nicaragua.
+
+We have a really awesome design that we did not invent, but we are implementing from another partner organization called Compatible Technology, and they’re actually based up in Minnesota. They developed the design of a water chlorinator to be used for community-sized water systems. It utilizes PVC, and you can control the amount of water that’s diverted that flows over a chlorine tablet, and you can regulate and calibrate the amount of chlorine that’s inserted into the community water system.
+
+Existing systems would include a pipe that’s piped up to a stream up in the mountains. Sometimes I’ve seen these pipes go up to seven miles long to get to a nice, fresh stream of water. Then you utilize gravity to feed the water into a tank, and the water is distributed in smaller pipes to homes, so people can have access to relatively clean water. One of the issues we have is that water may look clean, but obviously it can contain a lot of bacteria. If a cow had manure up in the stream, or the stream was contaminated with dirt or heavy rains, that bacteria would travel through the pipe all the way down to the valve, so people will be drinking that even though it may look clean.
+
+By utilizing this new water chlorinator device, called the CTI-8, we can now chlorinate water for the whole community, because all the water would pass through this water chlorinator, go into the tank, and disinfect the bacteria, providing people with clean water. A lot of training goes into this. And this has been one of our most important technologies.
+
+Some really cool stat. I was just in Nicaragua last February, and we were visiting the MINSA, the Ministry of Health. We were meeting with one of the directors of the department, and in the equivalent of a county in that department, they had reported in the year 2011, they had 14 deaths, mostly children, from dehydration due to diarrhea. And then, she said, in the year 2012, they had only four. The reason that she put to this was because people now had access to clean water. Now, obviously, there’s other parts to it, but clean water is at the very forefront of that. That was just an amazing experience for me, and really kept the fire going for us to keep promoting and getting this installed in as many parts of Nicaragua as we can. We’ve installed only 100 and some water chlorinators, and there’s over 5,000 community water systems. We’ve been doing this for about a year and a half, and we have a long ways to go.
+
+Paul: Well, congratulations. Those are great achievements.
+
+Wes: Thank you. We have an awesome team, like I said. They’ve been doing an amazing job. They deserve all the credit.
+
+## 36:01 Turning community leaders into experts
+
+Paul: What’s next for EOS?
+
+Wes: We always continue looking into new technologies, and actually, we’re working on a new cycle of promotion. We have a team of nine, and we’re working in the northern part of Nicaragua, but getting to rural areas is very difficult, putting gas in our truck or taking motorcycles to get out to these communities. It takes hours and hours to get there, and that limits us and the amount of people that we can help.
+
+So we find a new community and find a community leader. Somebody may be a little bit more educated, maybe has taken a couple more risks, may have a little bit nicer home than other people in the community, but people respect them. And we get one of our technologies in their hands, install it in their home, let them experiment with it, touch it, see it, understand how well it works, be it an oven, be it a biogas digester, a drip irrigation system. Then family members, community members come by, and they understand it, and they like it.
+
+When we come back to visit the community, we find out that more people would like this technology. So we bring materials, and now we take the community leader with us to the new person’s home and install a second technology in the community. We do that a couple times until the community leader has installed three or four of these technologies and becomes a local expert. It serves as a sustainable cycle, where the knowledge stays within the community. If there’s troubleshooting, or if other people want it, they can go to the community leader. We can provide the community leader with materials that we can buy in bulk and send to them at a much cheaper rate. Obviously, it takes a little bit more effort up front, but it can really make a bigger difference in the end.
+
+## 38:10 The STATEment Makers honor and what’s next
+
+Paul: Wes, tell me about the STATEment Makers honor that was awarded to you from Iowa State University. How did that come about?
+
+Wes: I believe I was nominated, and it was an amazing honor. I believe it’s of younger alumni who’ve done something in the community. It was a friend at a church that I attended, St. Thomas Aquinas in Ames. She was really, I guess, impressed with some of the things that I was doing, and so she nominated me for my work, and I guess I was selected as one of the STATEment Makers for the year.
+
+Paul: How did you find out about that?
+
+Wes: I was notified by one of the alumni association members. They congratulated me and sent us a report and biography of all the other members, and I was able to learn about some of the awesome things that other young alumni are doing throughout the world.
+
+Paul: Hey, congratulations.
+
+Wes: Well, thank you so much. Appreciate it.
+
+Paul: What’s next for you?
+
+Wes: Continuing to work on projects with EOS, continuing to develop my skills with international development. There’s so many other opportunities, and so many people to help. Obviously, fundraising is super important for us. Really, it’s building EOS to the next level. Right now, like I said, we have all volunteers in the U.S. Our hope is in the next couple of years, we can get a couple of paid people in the U.S. to really take EOS to the next level. And we are always looking to go into different countries in Central America, at least to start out. But being very strategic and very smart with our money, it makes sense to focus in one area and really make a big impact before we spread out to other areas.
+
+Paul: Wes, if people out there want to get in touch with you, how do they do that?
+
+Wes: Check out our website, type in EOS International on Facebook. We also have a website, www.eosintl.org. We have a ton of information. We’re always posting updates from our team, pictures, and always looking for people to get involved. If you’re interested in donating, you can really see where your money goes, and it really makes a positive impact in Nicaragua.
+
+Paul: Wes Meier, thank you so much for talking to me today, and thank you for telling your story. Good luck to you and EOS in the future.
+
+Wes: Thank you so much, Paul. It’s been a pleasure being on the show.
+
+Paul: Recorded May 8, 2013.
+
