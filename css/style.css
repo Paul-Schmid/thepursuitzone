@@ -663,3 +663,68 @@ body {
   padding-left: 0;
   line-height: 1.6;
 }
+
+
+/* EPISODE TRANSCRIPTS */
+
+.transcript {
+  margin: 28px 0;
+  border-top: 1px solid #d6d6bf;
+  border-bottom: 1px solid #d6d6bf;
+}
+
+.transcript summary {
+  padding: 14px 0;
+  font-family: 'League Gothic', sans-serif;
+  font-size: 24px;
+  line-height: 28px;
+  text-transform: uppercase;
+  color: #c45624;
+  cursor: pointer;
+}
+
+.transcript summary:hover {
+  color: #59594f;
+}
+
+.transcript-note {
+  margin: 0 0 24px;
+  font-size: 14px;
+  font-style: italic;
+  color: #666666;
+}
+
+.transcript h2 {
+  margin: 32px 0 10px;
+  font-size: 22px;
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1.3;
+  color: #59594f;
+}
+
+.transcript p {
+  margin: 0 0 14px;
+}
+
+.transcript strong {
+  margin-right: 4px;
+  font-weight: 700;
+}
+
+.transcript-time {
+  margin-right: 6px;
+  padding: 3px 8px;
+  border: 1px solid #c45624;
+  border-radius: 4px;
+  background: transparent;
+  font: 400 14px/1.4 'Lato', sans-serif;
+  color: #c45624;
+  cursor: pointer;
+}
+
+.transcript-time:hover,
+.transcript-time:focus-visible {
+  background: #c45624;
+  color: #ffffff;
+}

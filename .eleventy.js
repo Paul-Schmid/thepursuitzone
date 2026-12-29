@@ -26,6 +26,10 @@ module.exports = async function (eleventyConfig) {
     return "https://audio.thepursuitzone.com/" + episodeAudio[episode];
   });
 
+  // An episode's transcript as HTML, or "" if it has none. See transcript.js.
+  eleventyConfig.addFilter("transcript", (episode) => require("./transcript.js")(episode));
+  eleventyConfig.addWatchTarget("./transcripts/");
+
   // The podcast feed still uses the episode photos' old WordPress addresses, so publish
   // a copy of each one there too. The list is in _data/oldImages.json.
   eleventyConfig.on("eleventy.after", ({ dir }) => {
