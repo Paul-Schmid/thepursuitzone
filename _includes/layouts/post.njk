@@ -1,6 +1,17 @@
 ---
 layout: layouts/base.njk
 ---
+{#- One recording's transcript. Clicking a time plays the recording it sits under. -#}
+{% macro transcriptSection(episode) %}
+{% set transcriptHtml = episode | transcript %}
+{% if transcriptHtml %}
+<details class="transcript">
+  <summary>Read the transcript</summary>
+  <p class="transcript-note">Made with software and lightly edited for reading. The audio is the official version. Click a time to play from there.</p>
+  {{ transcriptHtml | safe }}
+</details>
+{% endif %}
+{% endmacro %}
 <div class="home-layout">
 
   <article class="post">
@@ -14,7 +25,7 @@ layout: layouts/base.njk
     </figure>
     {% endif %}
 
-    {% if episode %}
+    {% if episode and not parts %}
     <audio class="post-player" controls preload="metadata" aria-label="Listen to {{ title }}" src="{{ episode | audioUrl }}"></audio>
     {% endif %}
 
@@ -22,23 +33,29 @@ layout: layouts/base.njk
       {{ content | safe }}
     </div>
 
-    {% set transcriptHtml = episode | transcript %}
-    {% if transcriptHtml %}
-    <details class="transcript">
-      <summary>Read the transcript</summary>
-      <p class="transcript-note">Made with software and lightly edited for reading. The audio is the official version. Click a time to play from there.</p>
-      {{ transcriptHtml | safe }}
-    </details>
+    {#- An episode recorded in several parts lists them under "parts" in its .md file. See posts/tpz049.md. #}
+    {% for part in parts %}
+    <section class="episode-part">
+      <h2>{{ part.title }}</h2>
+      <p class="post-date"><time datetime="{{ part.date | isoDate }}">{{ part.date | readableDate }}</time></p>
+      <p>{{ part.description }}</p>
+      <audio class="post-player" controls preload="metadata" aria-label="Listen to {{ part.title }}" src="{{ part.episode | audioUrl }}"></audio>
+      {{ transcriptSection(part.episode) }}
+    </section>
+    {% endfor %}
+
+    {% if not parts %}{{ transcriptSection(episode) }}{% endif %}
+
     <script>
-      document.querySelector(".transcript").addEventListener("click", (event) => {
+      document.querySelector(".post").addEventListener("click", (event) => {
         const button = event.target.closest(".transcript-time");
         if (!button) return;
-        const player = document.querySelector(".post-player");
+        const player = button.closest(".episode-part, .post").querySelector(".post-player");
+        document.querySelectorAll(".post-player").forEach((other) => { if (other !== player) other.pause(); });
         player.currentTime = Number(button.dataset.seconds);
         player.play();
       });
     </script>
-    {% endif %}
 
     {% if tags and tags.length %}
     <p class="post-tags">Tagged: {% for tag in tags %}<a href="/tag/{{ tag | tagSlug }}/">{{ tag }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>

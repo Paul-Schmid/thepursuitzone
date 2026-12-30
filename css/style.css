@@ -562,6 +562,15 @@ body {
   overflow-wrap: anywhere;
 }
 
+/* One part of an episode recorded in several parts. */
+.episode-part {
+  margin-top: 36px;
+}
+
+.episode-part > h2 {
+  margin-bottom: 4px;
+}
+
 .post-tags {
   margin-top: 28px;
   font-size: 14px;
