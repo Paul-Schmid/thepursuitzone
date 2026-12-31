@@ -30,3 +30,23 @@ I was born in the USA. I created The Pursuit Zone and its podcast to fill a crea
 <p>Questions or comments? Email me at <a href="mailto:&#104;&#101;&#108;&#108;&#111;&#64;&#116;&#104;&#101;&#112;&#117;&#114;&#115;&#117;&#105;&#116;&#122;&#111;&#110;&#101;&#46;&#99;&#111;&#109;">&#104;&#101;&#108;&#108;&#111;&#64;&#116;&#104;&#101;&#112;&#117;&#114;&#115;&#117;&#105;&#116;&#122;&#111;&#110;&#101;&#46;&#99;&#111;&#109;</a>.</p>
 
 Follow The Pursuit Zone on [Facebook](https://www.facebook.com/thepursuitzone), [Instagram](https://www.instagram.com/thepursuitzone/), [Twitter](https://twitter.com/thepursuitzone) and [YouTube](https://www.youtube.com/channel/UCXxWlMSfMcw7GWWya05I4TQ).
+
+<a id="interview"></a>
+
+## An interview about The Pursuit Zone
+
+In 2020, I answered nine questions about how the podcast started and how it's made. You'll hear only my side, so here are the questions, in order.
+
+<audio class="post-player" controls preload="metadata" aria-label="Listen to an interview about The Pursuit Zone" src="https://audio.thepursuitzone.com/tpz-interview-2020.mp3"></audio>
+
+*Recorded in 2020.*
+
+1. Who are you?
+2. What first motivated you to create podcasts?
+3. Why podcasts, compared with other platforms?
+4. What sustains your efforts?
+5. What are some of the challenges, technical and creative?
+6. Technically, how is it done: gear, hosting and uploading?
+7. Creatively, how is it done: where do your questions and interviewees come from?
+8. What's your future with podcasts or other platforms?
+9. Are there other bike touring podcasters you enjoy?
