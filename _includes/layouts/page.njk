@@ -4,4 +4,23 @@ layout: layouts/base.njk
 <article class="page-content">
   <h1>{{ title }}</h1>
   {{ content | safe }}
+
+  {#- A page with a recording can name its transcript: transcriptFile: "interview-2020" reads transcripts/interview-2020.txt. #}
+  {% set transcriptHtml = transcriptFile | transcript %}
+  {% if transcriptHtml %}
+  <details class="transcript">
+    <summary>Read the transcript</summary>
+    <p class="transcript-note">Made with software and lightly edited for reading. The audio is the official version. Click a time to play from there.</p>
+    {{ transcriptHtml | safe }}
+  </details>
+  <script>
+    document.querySelector(".transcript").addEventListener("click", (event) => {
+      const button = event.target.closest(".transcript-time");
+      if (!button) return;
+      const player = document.querySelector(".page-content .post-player");
+      player.currentTime = Number(button.dataset.seconds);
+      player.play();
+    });
+  </script>
+  {% endif %}
 </article>

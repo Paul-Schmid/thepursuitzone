@@ -1,6 +1,7 @@
 ---
 title: "About The Pursuit Zone"
 permalink: "/about/"
+transcriptFile: "interview-2020"
 description: "What do you call the area outside of the comfort zone? It’s called The Pursuit Zone. The idea behind The Pursuit Zone is to interview people that dream…"
 ---
 
@@ -44,9 +45,9 @@ In 2020, I answered nine questions about how the podcast started and how it's ma
 1. Who are you?
 2. What first motivated you to create podcasts?
 3. Why podcasts, compared with other platforms?
-4. What sustains your efforts?
-5. What are some of the challenges, technical and creative?
-6. Technically, how is it done: gear, hosting and uploading?
-7. Creatively, how is it done: where do your questions and interviewees come from?
+4. Technically, how is it done: gear, hosting and uploading?
+5. Creatively, how is it done: where do your questions and interviewees come from?
+6. What are some of the challenges, technical and creative?
+7. What sustains your efforts?
 8. What's your future with podcasts or other platforms?
 9. Are there other bike touring podcasters you enjoy?

@@ -1,0 +1,93 @@
+## 00:00 Who are you?
+My name is Paul Schmid. I am the creator, the host, the producer of a podcast called The Pursuit Zone. It’s an adventure podcast that I started in 2013.
+
+A little about myself, I am 48 years old. I was born in the USA and I live in the middle of the country, what we call the Midwest. I went to university after high school and I earned a degree in mechanical engineering. And since then, I have worked as an engineer in manufacturing, holding different titles such as manufacturing engineer and quality engineer.
+
+Since 2004, I’ve been living in the state of Minnesota, which is a great state. I think of all the states I’ve lived in as an adult, it is my favorite. We have an excellent state park system here. And I enjoy outdoor activities like trail running and cycling. And I’m fortunate to live about one mile away from a 5,000-acre city park, which just provides ample opportunities for those pastimes.
+
+## 01:05 What first motivated you to create podcasts?
+What were my initial motivations for getting into creating podcasts? When I was in my late 20s, I was at home visiting my mom over the holidays and I was probably bored. And so I turned the radio on and I heard this radio show and I just became mesmerized by the storytelling. And I later found out that the show was called This American Life. And I wanted to create something similar to that.
+
+And around 2004, I became aware of podcasts and I started researching equipment and thought about it. And there’s a website called Transom.org that I would always visit and I would get ideas about how to do it or what types of technology I would need. So I ultimately bought some equipment, a microphone and a recorder, but I didn’t really have any topic in mind.
+
+So around 2006, I started teaching myself how to play guitar and I thought that would make an interesting podcast. So that’s the first podcast that I ever began. It was called Single Coil Pickup. Basically, it was not a good podcast.
+
+Creating that podcast taught me a couple of things. First of all, that podcasting is not easy. It’s hard work, even when you’re just doing something as simple as a one-man podcast like Single Coil Pickup. The second thing is, around 2006, I learned of this platform called YouTube. And I very quickly realized that what I was trying to do through my podcast just didn’t make sense. I mean, YouTube’s a much better platform to talk about guitar. So I ultimately just quit that podcast. But I always remembered the lesson that podcasting is not easy.
+
+## 02:55 Why podcasts, compared with other platforms?
+So why podcasts in comparison to other platforms? Around that same time that I was starting to get into learning how to play guitar, I also began reading a lot of adventure blogs online, especially cycling-related blogs. Because, like everybody else, you go to your day job. You realize, this isn’t really how I want to spend my time. So you come home in the evening and you’re looking for an escape. So I began reading these adventure blogs and thinking to myself, “Oh, man, it’d be so great to just leave the world of the day job behind and go off on these grand adventures.”
+
+And I had heard that people were making money online creating travel blogs. So I thought, maybe I want to be a travel blogger at first. And I remember it was 2009. I was on a vacation in Puerto Vallarta, Mexico. It was the very first vacation that I’d ever taken. And why Puerto Vallarta? Well, I was a kid of the ’70s. And back then there was a show on television called The Love Boat. And they would go to this place called Puerto Vallarta. And there were these game shows, like The Price Is Right, and they would give away prize packages to Puerto Vallarta. So I always thought, what is this legendary place called Puerto Vallarta? So I went there in 2009 and found out for myself. It’s a fine place.
+
+When I was in Mexico, one evening sitting on the beach, that’s where the idea came from. Could I create a travel blog and make money from it? Could I quit my day job? And if I was going to have a website and a blog, what would I call it? And that’s where I was thinking about wanting to get out of your comfort zone, and then, well, what’s the area outside of the comfort zone called? And I decided, well, I’m going to call it The Pursuit Zone.
+
+And so I came back to the U.S., stayed in my job, but I bought the thepursuitzone.com domain. And I just sat on it for a while. And after just the evolution in my mind, after a few years, I began to say, “You know what? I’m going to do a podcast where I’m interviewing the people that are writing these blogs that I’m reading.” So in 2013, the podcast came to life.
+
+And so why podcasting? I think it gets back to some of the previous answers, but also at the time, YouTube in 2013 is starting to become a big thing. And I just wanted to go in a direction that other people weren’t going. And that’s why I liked podcasting. It was different.
+
+## 05:33 Technically, how is it done: gear, hosting and uploading?
+So technically, how is podcasting done? What type of gear and hosting do I use, et cetera? Well, in 2020, there’s so many more ways to publish podcasts and much more information online than in 2006 when I started. And it’s constantly changing.
+
+My process right now is, I have an Audio-Technica AT2005 microphone. I have a Mackie 8-channel analog mixer. I have a Windows PC. And I have a Marantz PMD660 digital recorder. So the mixer sits between the PC and the recorder. And that allows me to record interviews using Skype.
+
+And for editing, I began using Audacity. That’s free software I used for about my first 70 episodes. And then I switched over to Adobe Audition, which I pay around $25 a month for. And then I upload and I host my podcast with Libsyn. And I have thought about improving this. And it’s always fun to buy new gear. But so far, I’ve just kept this because it works and it’s paid for.
+
+## 06:42 Creatively, how is it done: where do your questions and interviewees come from?
+Creatively, how is it done? Where do I get my questions and where do I find people to interview? Well, there are blogs online, which I read. And I can find them sometimes through Google or various ways. Sometimes people email me and ask me to check things out. And that one thing leads to another, and I can find various blogs. Facebook pages are a great source to find things.
+
+There’s also local events that you can go to. Here in Minneapolis, where I live, we have a twice-a-year event called the Outdoor Adventure Expo. And so I can get exposed to people that are doing cool adventures through that. And especially if you live in the U.K., because it kind of seems like they’re the kings of adventure. So, I mean, there’s all kinds of cool adventure stuff going on in the United Kingdom. And London has a great event every year around November. It’s called the RGS Explore conference. And I’ve had the opportunity to go there three times. And I’ve met some really interesting people at that event.
+
+## 07:50 What are some of the challenges, technical and creative?
+What are some of the challenges, both technical and creative, with podcasting? Okay, I might get into my pet peeves and my frustrations with this type of a question. This is a big question, a lot of things to cover here.
+
+So let me start by saying that a basic podcast takes around 10 hours to produce from start to finish. And that could be many more hours if I’m reading a book, for example, to get prepared, or the blog is very extensive, and I have a lot of things to read through in the person’s blog. But a basic one where I don’t have to do an insane amount of preparation takes around 10 hours to produce.
+
+So let me talk about the different steps. I think there’s like five steps I’d break it down into in my process, and talk about some of the challenges there. The first thing is recruiting. After that, you have to prepare. Number three is interview. Four is edit. And then finally, number five is the publishing.
+
+## 08:48 Step one: recruiting
+So let’s start at recruiting. First of all, I just have to find things that interest me. After 187 episodes that I’ve produced now, that can be somewhat of a challenge. The next thing is just getting in contact with the person. And sometimes that can be a challenge. If they have a website and they don’t have any email address or contact form on the website, then that’s a little bit of a frustration.
+
+And also just getting people to respond to your queries for an interview. I have the data. I haven’t gone through and calculated this, but I would guesstimate that only 50% to 60% of people respond to my queries. But it’s just a matter of constantly looking for people and sending out emails and making sure it gets done.
+
+## 09:42 Step two: preparation
+And then you move on into the next step, which is the preparation. So this can be challenging, especially in the summertime. Because if it’s 7 p.m. on a Friday and it’s a beautiful summer evening and you really want to be out riding your bike, but you need to be in front of the computer reading through a blog in order to create questions for the show notes for an interview that you have coming up in two days, that can be a challenge. But you got to do it. It’s part of what you signed up for when you’re going to be doing an interview podcast.
+
+Part of my preparation involves creating what I call show notes. And that involves writing an introduction and then taking the information that I’ve gathered from their blog or from their YouTube channel, preferably a blog, and then turning that content into questions. And then arranging the questions in the correct order. And then getting those show notes to the guest a day or two ahead of time, so they can look through them and mentally prepare themselves and get themselves set up for the interview.
+
+## 10:56 Step three: the interview
+So then that brings us to step three, the interview. So what are some challenges? Well, if I’m doing U.K. interviews, then I’m going to be waking up at 4:30 in the morning, so we can start the interview at 6 a.m., which is usually 12 p.m. U.K. time. And so now I’m hoping the guest is going to show up. I’m hoping the internet connections are going to be good. I hope Skype’s going to be working good. I hope our sound quality is going to be good. I hope there’s not too much static on the line.
+
+But Skype has been getting better, and for the most part, things usually turn out. And as I’ll mention here quickly, that’s one of the reasons why I also moved up to Adobe Audition, because I wanted to get some better noise reduction capabilities.
+
+## 11:43 Step four: editing
+Okay, so after we get the interview done, then it comes into the editing. So now my original plan was to do no editing on this podcast whatsoever. But after I listened to the first few episodes that I had recorded, I realized, oh my gosh, people say “um” an incredible amount of time, and I don’t want to listen to this, and I don’t think my audience is going to want to listen to this.
+
+So then I began having to edit this. And most of the time I’m just editing out ums, and editing out what I call false starts, which is when people begin to answer a question, they throw a jumble of words in there before they actually get to answering the question. So I cut all that out too, just to tighten up and make it sound better for the listener.
+
+But I can give you a couple of examples of edits where I created a lot more work for myself. One was episode 70 with Axe Rawlinson. What had happened was Axe is in New Zealand. When it came time to do the interview, there was a lot of static on the line. And back in the day, I was kind of hard-headed about this. And I would say, “Look, this is the time we set. We got to get this done because I got to get this episode published.” So we went ahead with the episode.
+
+There was so much static that I ended up purchasing Adobe Audition at that point to get the better software. And then I had to spend a ton of time trying to figure out how to cut out the static. In doing so, I destroyed the qualities of my own voice. And I had to re-edit all of myself asking the questions again, trying to match the same tone of voice that I had in the original interview. And then go back and piece it all together. I added hours into the edit. Not fun. So nowadays, if that would happen again, I would say, “Look, Axe, we’re going to have to reschedule, so I don’t have to spend so much time editing.”
+
+Another example. I sometimes have short conversations with the guests after the interview. And this one guest I had said, “Man, Paul, I feel like I was just all over the place with my answers.” And I said, “Don’t worry about it. It’ll sound great when it’s done.” But the reason he felt that way is because I didn’t do my job as a host, and I asked the questions in the wrong order. And so that’s another example now where I’m in the edit, trying to move all these questions around and reordering them. And it just adds hours onto the edit.
+
+## 14:14 Step five: publishing
+Okay. So editing challenges over, what’s next? Publishing, getting the stuff up to the website, getting the stuff up into Libsyn. This isn’t really difficult. There’s nothing really technically challenging here. It’s just not a lot of fun. It’s a little time-consuming. But fortunately, Libsyn has tools on their website and on their platform now that they didn’t have years ago. And it’s making it easier and easier to just get things uploaded once and then automatically pushed out to everywhere.
+
+## 14:47 What sustains your efforts?
+So what sustains my efforts? Well, I think it’s a number of things. Of course, receiving positive feedback from the listeners, so that I know what I’m doing is making a difference for somebody, it’s always nice to hear that. And I think, too, we all want to leave something behind of ourselves, some sort of a legacy. Maybe this is a legacy project, you could say. I just want to create something that’s good and that I can leave behind, for people many years from now that can still discover this podcast and listen to it and hopefully get something out of it.
+
+But personally, it gets down to, I just get to talk with a lot of interesting people. I get to live vicariously through their adventures. So basically, I can keep plugging away at my day job here, for a few more years anyway, until hopefully I can retire and maybe do this podcast full time. Who knows?
+
+But ultimately, what sustains the efforts is me, and making sure that I don’t get burned out from the podcast. And I have had to take breaks, and I do take breaks, and those breaks are important because it lets me take a step back from the podcast, figure out what I want to do next with it and come back with a renewed energy to do another 18, 20 more episodes before I take another break.
+
+## 16:08 What’s your future with podcasts or other platforms?
+What is my future with podcasts and/or other platforms? Well, for now, I plan to stick with podcasting. I wish it was more like YouTube where I could just put my content out there and I could earn revenue like the video producers do. But really, I like the simplicity of the podcast format, and I plan on producing The Pursuit Zone as long as I can stay interested in doing so.
+
+## 16:37 Are there other bike touring podcasters you enjoy?
+Are there any other podcasters on the bike touring topic that I enjoy? No. And the reason is I just don’t listen to adventure type of podcasts. In fact, I didn’t even start listening to podcasts until maybe 2016. And especially when I’m creating content, I just don’t listen to a lot of podcasts because I just don’t have time.
+
+The podcasts that I do tend to listen to tend to be more around entrepreneurial podcasts, personal finance podcasts, some travel podcasts. For example, The James Altucher Show, occasionally The Rich Roll Podcast, Smart Passive Income, ChooseFI, Zero To Travel, Travel Like a Boss.
+
+And then last but not least, I can’t leave out The Feed, which is a podcast produced by Libsyn. It’s a podcast about podcasting. And I think if you’re going to be a podcaster, it’s important to stay up on what’s going on in the world of podcasts because it’s constantly changing. And The Feed comes out every other week, and allows me to do that.
+
+So be sure to check out my podcast, The Pursuit Zone. And thank you for listening to my story.
