@@ -51,3 +51,5 @@ In 2020, I answered nine questions about how the podcast started and how it's ma
 7. What sustains your efforts?
 8. What's your future with podcasts or other platforms?
 9. Are there other bike touring podcasters you enjoy?
+
+*This site uses Cloudflare Web Analytics to count visits. It doesn't use cookies or track you across other websites.*
